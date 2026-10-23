@@ -119,6 +119,9 @@ favourable serous peritoneal subset),
 choosing another hospital by evidence (case volume, not newer
 hospitals or sequencers; stent-failure predictors; what the FRANCOGYN
 "51 %" really compares),
+provisional versus final discharge reports ("vis." versus "sig."),
+reading the report after a long stay, a delivery as a pile of PDFs,
+checking a new physiotherapy prescription, reading back every sent mail,
 a one-page weekly timetable with link annotations, calendar invites and threaded replies via the Gmail REST API — never the Gmail MCP connector or
 browser automation for that; the user has said so explicitly). They are
 not part of the document. Keep them free of any personal data: no patient

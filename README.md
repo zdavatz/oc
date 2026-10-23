@@ -332,6 +332,39 @@ what to check before the first cycle:
   (low-molecular heparin, thiamine) versus what was added (fixed
   paracetamol, protein powder, on-demand magnesium). Ask for the report
   by e-mail as well as on paper, and for the final version when it comes.
+- **Provisional or final.** The provisional report says "(provisorisch)"
+  in its title, and the most senior physician has only "vis." (reviewed)
+  next to the name. In the final report the title has no suffix, and the
+  last signatory has "sig." (signed) plus the line that the report was
+  signed electronically. A report sent days after discharge, with no
+  cover text, is usually the final one. Check those three marks before
+  calling it final.
+- **Reading the report after a long stay.** Compare it with the raw data
+  you already hold, not only with what the ward said:
+  - **Antibiotics.** The table gives exact start and stop dates for each
+    drug. "Completed the recommended ten days" means the patient goes
+    home without one, so fever becomes the main warning sign.
+  - **Microbiology.** The attached final reports answer questions the
+    interim reports left open, such as the full susceptibility test.
+  - **Gaps.** Note what is still missing: control blood cultures after
+    the last positive set, or an echocardiogram done before a later
+    bacteraemia.
+  - **Last labs.** Hold the discharge medication against the last values:
+    a low potassium with no supplement, or a diuretic stopped with weight
+    checks handed on.
+  - **Errors.** Look for slips, such as an eye gel listed as "nasal" or a
+    baseline creatinine taken from the wrong day.
+  - **Addressees.** The addressee is the GP, often one the family has not
+    dealt with yet. The copy list shows who else knows.
+  - **Next steps.** The next procedure date (a nephrostomy exchange about
+    six weeks after insertion) is in the plan, with a separate
+    appointment letter to follow.
+- **Delivery as a pile of PDFs.** One mail can carry 25 or more
+  attachments with no text. Files named `Dokument_aus_Synedra*.PDF` are
+  the interim reports from the archive viewer, and the `Bericht_'…'`
+  files are the final reports. Extract all of them with their original
+  names into a dated folder, check `md5sum` for duplicates, and keep a
+  copy of the discharge report under a short name.
 - **Home care (Spitex) after discharge.** The hospital issues a
   physician's Spitex order (scope, frequency, duration, insurance class)
   and a physiotherapy prescription (nine sessions, first within five
@@ -894,6 +927,13 @@ Two patterns that proved useful beyond PDFs:
   with `pdfseparate`, check that stamp and signature are legible, and
   send it. A first prescription covers at most nine sessions and must
   be started within five weeks, so the next discharge needs a new one.
+- **A new prescription after the next discharge.** Check it before
+  sending it on. Is "Domizilbehandlung" (treatment at home) ticked? A
+  practice that only treats at home needs that box for billing. Is a
+  treatment type ticked? When was it issued? The first treatment must
+  be within five weeks of that date. Send the photo with the preferred
+  time of day, and give the patient's own phone number so the practice
+  can arrange the time with her directly.
 - **Who asked for what.** Keep apart what a third party requested and
   what was merely suggested here. A follow-up listed as "still open"
   can look like someone's request weeks later; when asked, say plainly
@@ -927,6 +967,13 @@ Two patterns that proved useful beyond PDFs:
 - **Draft vanished before sending.** `drafts.send` answering "Message
   not a draft" usually means the user already sent it from the Gmail UI,
   often with recipients added. Check the Sent folder before resending.
+- **Read back what was sent.** After two `drafts.update` calls,
+  `drafts.send` once sent the version without the second change, and the
+  phone number was missing. Possibly the draft was open in the Gmail UI
+  and autosaved over it. After every send, fetch the sent message with
+  `messages.get(format='raw')` (the compose scope allows it) and check
+  its body and attachments. Report "sent" only after that check. If
+  something is missing, send a short addendum in the same thread at once.
 - **Cite the right law.** A cantonal hospital is a cantonal body, so the
   federal Data Protection Act (Art. 25 DSG) does not apply directly. In
   Zurich the basis is § 20 IDG (access to one's own personal data),
