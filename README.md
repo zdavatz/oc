@@ -804,6 +804,51 @@ Sources: [NCCN changes into 2026](https://www.onclive.com/view/experts-unpack-th
 [FDA approvals Q1 2026, AACR](https://www.aacr.org/blog/2026/04/01/fda-approvals-in-oncology-january-march-2026/),
 [Mirvetuximab + carboplatin, SGO 2026](https://www.oncozine.com/sgo-2026-phase-2-trial-highlights-efficacy-and-safety-of-mirvetuximab-soravtansine-carboplatin-in-platinum-sensitive-ovarian-cancer/).
 
+## Health insurance during treatment (notes)
+
+Swiss insurers post next year's policy in their customer portal in
+early October. During cancer treatment, read it for three things:
+
+- **The care model.** In a telemedicine model ("Telmed") the patient
+  must call the insurer's medical hotline before every doctor or
+  hospital visit, except in an emergency. If she does not, benefits can
+  be cut. With weekly chemotherapy and regular tube changes this is
+  tedious. Ask the insurer whether one notification of the ongoing
+  treatment is enough, or switch to a free-choice model.
+- **The deductible.** When high costs next year are certain, a low
+  deductible usually pays.
+  - Out-of-pocket maximum: the deductible plus at most CHF 700
+    co-payment. That is CHF 3,200 at a CHF 2,500 deductible and
+    CHF 1,000 at CHF 300.
+  - The premium discount for the high deductible may by law be at most
+    70 % of the extra risk of CHF 2,200, so about CHF 1,540 a year.
+  - Ask the insurer for the exact new premium.
+- **The deadline.** A lower deductible or another care model applies
+  only from 1 January. Written notice signed by the insured person must
+  *reach* the insurer by 30 November (Art. 7 para. 2 KVG with Art. 94
+  para. 2 KVV; [FOPH overview](https://www.bag.admin.ch/dam/bag/de/dokumente/kuv-aufsicht/krankenversicherung/wechsel-in-der-okp-erklaerung-begriffe-2025.pdf.download.pdf/wechsel-in-der-okp-erklaerung-begriffe-2025.pdf),
+  [Federal Administrative Court C-5198/2018](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-5198-2018_2024-06-10.pdf)).
+  Health status plays no part in basic insurance, so the insurer cannot
+  refuse the change.
+
+A supplementary hospital insurance (semi-private) has its own
+deductible under contract law. Neither the 30 November rule nor
+anything else above applies to it.
+
+Send the proposal together with the letter it needs. Attach a one-page
+letter ready to sign: sender, insurer's address, policy number in the
+subject, the change and its legal basis, and that the care model and
+supplementary policies stay as they are. Add a request for written
+confirmation and the new premium, a relative's phone number for
+questions, and blank date and signature lines. Then:
+
+1. Print it, fill in the date and have the insured person sign it.
+2. Send it by registered mail, or upload a scan through the insurer's
+   portal messaging. The portal logs the date of receipt at once.
+3. Keep the sent message or the postal receipt.
+4. If no confirmation arrives by mid-November, also send it by
+   registered mail.
+
 ## Sending mail with attachments
 
 Gmail's web connector cannot carry real attachments and driving the Gmail
