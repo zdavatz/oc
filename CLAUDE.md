@@ -122,6 +122,8 @@ hospitals or sequencers; stent-failure predictors; what the FRANCOGYN
 provisional versus final discharge reports ("vis." versus "sig."),
 reading the report after a long stay, a delivery as a pile of PDFs,
 checking a new physiotherapy prescription, reading back every sent mail,
+the practice's own secretary as an insider (full medical detail),
+forwarding an appointment letter with a summary,
 a one-page weekly timetable with link annotations, calendar invites and threaded replies via the Gmail REST API — never the Gmail MCP connector or
 browser automation for that; the user has said so explicitly). They are
 not part of the document. Keep them free of any personal data: no patient

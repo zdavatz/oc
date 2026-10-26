@@ -921,6 +921,25 @@ Two patterns that proved useful beyond PDFs:
   are two texts: medical detail stays with her, patients get one
   sentence ("absent for health reasons until further notice") and,
   where it exists, a deputy to turn to.
+- **The practice's own secretary is an insider.** When the patient
+  runs a practice, its secretary needs the full medical picture to plan
+  the practice: diagnosis, course, labs, medication, next appointments
+  and warning signs, the same as the family. Do not strip medical
+  details because a mail also goes to "staff". Only what she passes on
+  to the practice's patients is cut down.
+- **Forwarding an appointment letter.** An outpatient clinic may send
+  the letter as a PDF attached to a mail whose body holds nothing but
+  the patient's name and date of birth. Forward the original PDF with a
+  summary in the body:
+  - date, time and purpose of the appointment, the floor and how early
+    to check in;
+  - what to bring: insurance card, ID, earlier reports, the medication
+    list (the latest discharge report will do) and a diary;
+  - how to cancel: at least 24 hours ahead, otherwise a no-show fee;
+  - how to get there.
+
+  Add the medical status the appointment is about, and the questions to
+  ask there.
 - **The physiotherapist asks for the prescription.** Treatments at home
   are billed against the hospital's prescription from the discharge
   papers. Find it in the photographed papers, cut the single page out
