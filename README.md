@@ -271,6 +271,53 @@ A separate throw-away Rust crate (genpdf, same DejaVu fonts, plain
 and merge it with the scanned originals via `pdftk`. It lives outside this
 repository because it contains patient data.
 
+## Following the tumour marker and the treatment plan during chemotherapy (notes)
+
+During weekly outpatient chemotherapy, results arrive by mail in small
+pieces: one week a full blood count and chemistry, the next a report
+with a single value. Keep a running table and read each new value
+against it.
+
+- **CA-125 is the yardstick for serous ovarian cancer.** Under
+  treatment, a fall of at least 50 % from the pre-treatment value counts
+  as a response by the GCIG criteria. The criteria require a
+  pre-treatment value of at least twice the upper limit of normal, and a
+  confirming sample at least 28 days later
+  ([Rustin et al. 2011](https://doi.org/10.1097/IGC.0b013e3182070f17)).
+  Compare values from the same assay only: the report states the method
+  (for example Roche or Brahms), and the two are only partly comparable.
+- **Ask for the baseline.** A value from months before treatment is not
+  the pre-treatment value. Without a value at the start of chemotherapy
+  and a few during the first cycles, the speed of the fall (KELIM,
+  [calculator](https://www.biomarker-kinetics.org/)) cannot be worked
+  out. Ask for CA-125 with every cycle, and for all earlier values from
+  the very first measurement.
+- **Read it with the other values.** A falling marker together with a
+  falling alkaline phosphatase, a rising haemoglobin, normal platelets
+  and a normal albumin points the same way. A single value is not a
+  scan.
+- **Potassium and transport time.** The report gives the time the
+  sample was taken and the time it reached the lab. Hours in between can
+  raise potassium falsely (cells leak). A borderline value with a short
+  delay is real; recheck it at the next draw.
+- **Ask for the treatment plan in writing.** It is often not handed
+  out. Ask the department secretariat for:
+  - the regimen and drugs, with the start date
+  - each drug's dose per administration in mg and how it was
+    calculated (AUC or mg/m², body surface, weight, kidney function)
+  - dates of past and planned doses, and the number of cycles
+  - dose changes
+  - premedication and supportive drugs
+  - planned checks (labs, CA-125, imaging)
+- **Say "from the start" in the first mail.** "All values since date X"
+  invites exactly that. If the first request was too narrow, send a
+  short addition at once in the same thread rather than a second
+  request later.
+- **Reminders work.** When labs from a visit have not arrived by the
+  next morning, a short reply in the thread of the last lab mail, naming
+  the case number and the date of the draw, is usually answered the
+  same day.
+
 ## Receiving documents from a Swiss hospital
 
 Hospitals send records through HIN Mail. The Gmail message is only a
