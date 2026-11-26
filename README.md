@@ -318,6 +318,39 @@ against it.
   the case number and the date of the draw, is usually answered the
   same day.
 
+### FAPI PET during chemotherapy (notes)
+
+FAPI PET images fibroblast activation protein in the tumour stroma
+instead of glucose uptake (FDG). What the evidence says, as of late 2026:
+
+- **Staging: better than FDG for the peritoneum.** FAPI found 96.8 %
+  versus 83.0 % of peritoneal metastases in 49 patients with epithelial
+  ovarian cancer ([EJNMMI 2023](https://link.springer.com/article/10.1007/s00259-023-06369-z)),
+  and was far more sensitive in platinum-sensitive recurrence
+  ([EJNMMI 2023](https://link.springer.com/content/pdf/10.1007/s00259-022-06096-x.pdf)).
+  Against surgical findings it also beat contrast CT
+  ([JNM 2026](https://jnm.snmjournals.org/content/67/11/1741.full.pdf)).
+- **Lower specificity.** Scars, inflammation and fibrosis take it up too
+  ([FAPeCa, JNM 2026](https://jnm.snmjournals.org/content/67/8/1223)).
+  After stents, nephrostomies, infections or surgery this can produce
+  false positives.
+- **Response to chemotherapy: unproven.** Trial protocols state that the
+  effect of chemotherapy on FAPI uptake is unknown and that the method
+  is not yet routine
+  ([NCT05903807](https://clinicaltrials.gov/study/NCT05903807),
+  [NCT05824247](https://clinicaltrials.gov/study/NCT05824247)). No
+  results yet.
+- **What to do instead.** Under chemotherapy, response is followed with
+  CA-125 and, after about three cycles, a CT. A PET is worth asking for
+  only if its result would change a decision: whether surgery is still
+  an option, or a rising marker with an unremarkable CT.
+- **Cost.** Check with the nuclear medicine department whether the
+  tracer is available, and with the insurer whether a cost approval is
+  needed before booking.
+
+Question for the oncologist: "When is the first imaging planned, CT or
+PET, and is there a decision a FAPI PET would change?"
+
 ## Receiving documents from a Swiss hospital
 
 Hospitals send records through HIN Mail. The Gmail message is only a
