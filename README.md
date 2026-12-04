@@ -423,6 +423,55 @@ relative), with the pre-filled and the blank folder attached. Ask for a
 scan of the completed, signed folder and return it yourself to the
 counselling service, so it goes back in one piece.
 
+### A relative insured abroad (notes)
+
+A daughter or son living in another country gets counselling and the
+targeted test there, through that country's public system. Testing in
+Switzerland is a poor fit: someone not insured here pays privately, and
+the European Health Insurance Card does not cover planned care (that
+would need a prior S2 authorisation from the home insurer).
+
+**Spain, as an example.** The public system (SNS) has hereditary-cancer
+counselling units (Unidad de Consejo Genético en Cáncer Hereditario /
+Familiar) in most autonomous communities. Spain revised the genetics
+part of the common service portfolio in 2024, citing unequal access
+between regions ([Orden SND/606/2024](https://www.boe.es/eli/es/o/2024/06/13/snd606)).
+Madrid runs a regional familial-cancer programme
+([Programa de Cáncer Familiar](https://www.comunidad.madrid/servicios/salud/programa-cancer-familiar)).
+The route is the family doctor (médico de familia) at the local health
+centre, who refers to the unit at the responsible hospital
+([Atención Primaria](https://www.elsevier.es/es-revista-atencion-primaria-27-pdf-download-S0212656711000990)).
+Criteria and circuits differ by region; a known pathogenic variant in a
+first-degree relative is a reason for referral everywhere.
+
+**What the relative takes along.**
+- The variant report. A liquid-biopsy report from a large panel
+  provider usually contains an English results table and the English
+  original report: point to the page and line (gene, protein and cDNA
+  change, allele fraction).
+- A short paragraph in the local language for the family doctor:
+  - the parent's diagnosis and age
+  - the variant with both notations and its allele fraction
+  - that germline testing of the parent is under way
+  - other affected relatives
+  - a request for referral to the counselling unit, with the report
+    attached
+- Later, the parent's germline result. Send it on as soon as it
+  arrives; the relative need not wait for it to book the first
+  appointment.
+
+### When a written request goes unanswered (notes)
+
+If a department secretariat has not answered a written request for
+results or a treatment plan within a week, write to the treating
+physician directly and copy the secretariat:
+- state the date of the first request and that it is unanswered
+- repeat the request as a numbered list, so each item can be ticked off
+- add anything new, for example the labs from the latest visit
+
+One mail then reaches both the person who decides and the office that
+sends the documents.
+
 ## Receiving documents from a Swiss hospital
 
 Hospitals send records through HIN Mail. The Gmail message is only a
