@@ -351,6 +351,78 @@ instead of glucose uptake (FDG). What the evidence says, as of late 2026:
 Question for the oncologist: "When is the first imaging planned, CT or
 PET, and is there a decision a FAPI PET would change?"
 
+## Genetic counselling after a possibly inherited variant (notes)
+
+When a liquid biopsy or tumour panel shows a BRCA1/2 variant at an allele
+fraction near 50 %, the pathology report usually recommends germline
+testing. In a Swiss university hospital this goes through the
+gynaecology clinic's counselling service for familial breast and
+ovarian cancer.
+
+**What arrives.** A scanned folder with a short "please return
+completed" mail:
+- a cover letter and an information sheet (process, costs)
+- an acknowledgement to sign
+- a questionnaire on height, weight, menstruation, menopause, children,
+  the pill, hormone therapy, mammography, breast and gynaecological
+  operations, alcohol
+- a family tree (name, first name, birth date, tumour/organ, age at
+  diagnosis for each relative)
+- the national standard questionnaire on familial risk (Swiss Society of
+  Medical Genetics and Swiss Society of Senology): cancer before 51,
+  triple-negative or bilateral breast cancer, ovarian cancer, male
+  breast cancer, earlier gene tests in relatives, Ashkenazi descent,
+  other tumours
+
+After the forms come back: counselling appointment, cost approval from
+the insurer, blood sample, result in about four weeks, follow-up
+appointment.
+
+**Who fills it in.** Only the patient. Relatives often ask whether they
+must fill in the forms or are invited too: no, not with this folder. But
+the family tree needs their knowledge. Ask every branch of the family
+for cancers, type and age at diagnosis, and age at death of the
+patient's parents, siblings, aunts and uncles.
+
+**Relatives' own testing.**
+- The usual order is index patient first. A variant found in blood
+  cfDNA may still be somatic; only the germline test settles it. If it
+  is somatic, relatives need no test.
+- Once confirmed, each first-degree relative carries it with a
+  probability of 50 %. They are tested for the known variant only,
+  which is simpler and clear-cut.
+- Relatives need not wait. The same service accepts self-referral or
+  referral by a GP or gynaecologist. The index result is usually back
+  by the time of their appointment.
+- Basic insurance covers counselling and testing when the Swiss
+  guidelines are met; the hospital requests cost approval first.
+- Whether to be tested is each relative's own decision. A positive
+  result opens targeted screening for women and men.
+
+**Pre-filling a scanned form.** The folder is image-only (no text, no
+form fields), and two pages are scanned sideways.
+1. Render each page with a coordinate grid in PDF points
+   (`pdftoppm -r 144`, PIL lines every 10–20 pt with labels). Read the
+   label values, not the image pixels.
+2. Draw the entries with reportlab on an overlay of the same page size,
+   in a colour that stands out from the print (blue). For sideways
+   pages use `translate()` plus `rotate(90)`, with the baseline on the
+   right of each strip.
+3. Stamp it with `pdftk form.pdf multistamp overlay.pdf output
+   filled.pdf`.
+4. Re-render and check every cross on its box; adjust and repeat.
+   Expect one or two rounds.
+
+Fill in only what the records or the family state. Leave everything
+else blank, including the date and signature, and list the open
+questions separately.
+
+**Delegate the open questions.** Send them, numbered and grouped by
+page, to whoever sees the patient in person (a practice secretary or a
+relative), with the pre-filled and the blank folder attached. Ask for a
+scan of the completed, signed folder and return it yourself to the
+counselling service, so it goes back in one piece.
+
 ## Receiving documents from a Swiss hospital
 
 Hospitals send records through HIN Mail. The Gmail message is only a

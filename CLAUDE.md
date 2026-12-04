@@ -131,6 +131,9 @@ baseline and KELIM, transport time and potassium, asking for the full
 treatment plan with doses, "from the start", lab reminders),
 FAPI PET during chemotherapy (better peritoneal staging than FDG,
 lower specificity, response assessment unproven, when to ask for it),
+genetic counselling after a possibly inherited variant (the folder,
+who fills it in, relatives' own testing, pre-filling a scanned form with
+a reportlab overlay and pdftk multistamp, delegating open questions),
 a one-page weekly timetable with link annotations, calendar invites and threaded replies via the Gmail REST API — never the Gmail MCP connector or
 browser automation for that; the user has said so explicitly). They are
 not part of the document. Keep them free of any personal data: no patient
