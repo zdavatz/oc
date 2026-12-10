@@ -317,6 +317,20 @@ against it.
   next morning, a short reply in the thread of the last lab mail, naming
   the case number and the date of the draw, is usually answered the
   same day.
+- **Labs between cycles.** A falling white count that stays in range
+  is the expected effect of weekly carboplatin/paclitaxel. Potassium
+  creeping above range while kidney values are stable usually means the
+  potassium supplement can stop; the clinic often says so by phone.
+  Spontaneous urine with nephrostomies may show masses of yeasts and
+  leukocytes with negative nitrite: see the candida note under
+  "Evening checks on the ward". Ask whether a culture with fungal
+  identification was sent and whether it matters before the next
+  nephrostomy exchange.
+- **Combine new questions with a reminder.** When the staff member who
+  sends the latest labs is not the one who left earlier requests
+  unanswered, ask the new questions in reply to her mail and list the
+  still-missing items below them (with the dates of the first
+  requests), asking her to forward them if she cannot answer herself.
 
 ### FAPI PET during chemotherapy (notes)
 
@@ -422,6 +436,34 @@ page, to whoever sees the patient in person (a practice secretary or a
 relative), with the pre-filled and the blank folder attached. Ask for a
 scan of the completed, signed folder and return it yourself to the
 counselling service, so it goes back in one piece.
+
+**When the completed folder comes back.** Read every page before
+returning it:
+- note what is still blank (a relative's cancer type or age at
+  diagnosis, unticked boxes) and decide whether it blocks the
+  appointment; usually it does not, the counsellor asks again
+- pages may be scanned twice or separately; a duplicate is harmless,
+  but mention it in the cover mail
+- return it as a reply in the service's own thread, with a short
+  summary: diagnosis and age, the variant with its allele fraction,
+  affected relatives (type, age), children's birth years, earlier gene
+  tests in the family, and a request for an appointment
+- if the patient reads mail, say the invitation may go to her directly,
+  and copy her
+
+The service may answer the same day that the invitation is already on
+its way by post.
+
+**Late additions from relatives.** A sibling's or cousin's memory
+often fills a blank after the folder has gone out (type of cancer, age
+at diagnosis, relapse, year of death). If the relative
+replies to all, the service already has it. Keep the signed scan
+unchanged and file a separate amended copy: the new entries in the
+empty boxes plus one dated margin line naming the source. Separate
+scans of the same page differ slightly in position, so check each page
+on its own grid. Breast and ovarian cancer in one sibship is the
+pattern that fits BRCA1/2; age above 50 at diagnosis does not argue
+against inheritance.
 
 ### A relative insured abroad (notes)
 
@@ -1258,6 +1300,15 @@ Two patterns that proved useful beyond PDFs:
   With half-private insurance the patient has a free choice of senior
   physician; asking to be told in advance of chief-physician rounds, so
   a relative can attend, is reasonable.
+- **A garbled copy in the Sent folder.** If a mail sent through the
+  REST API shows its MIME boundary and `=C3=A4`-style text in Sent, but
+  arrives clean in the inbox, the cause is line endings: Python's
+  `as_bytes()` writes bare LF, Gmail stores the Sent copy as uploaded and
+  prepends its own CRLF `Received:` header, and the mix breaks the mail
+  client's parser. Delivered copies are normalised in transit. Build the
+  raw message with `as_bytes(policy=email.policy.SMTP)` and check that
+  every `\n` is part of a `\r\n`. Subject length or folding is not the
+  cause. Ask which copy looks broken before re-sending anything.
 
 ## Preparing a joint meeting and a second opinion (notes)
 
