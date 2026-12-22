@@ -435,6 +435,14 @@ request but not the images. Ask in the same thread for a PACSonWEB
 access code for that study (each study has its own code) or a DICOM
 download.
 
+The answer can come within the hour: a one-page PDF with a QR code and
+a PACSonWEB link plus code. Treat it like a password. File it readable
+only by you, never type it in for someone else, and download the study
+yourself as a DICOM ZIP (with DICOMDIR) for later work. The clinic
+replies to all, so whoever is in Cc of the request gets the code too:
+leave the family list out of image requests unless everyone should have
+access.
+
 ## Genetic counselling after a possibly inherited variant (notes)
 
 When a liquid biopsy or tumour panel shows a BRCA1/2 variant at an allele

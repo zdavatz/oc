@@ -135,7 +135,8 @@ reading a carboplatin dose list (Calvert, eGFR versus absolute clearance),
 plans that change quietly, how many marker values exist, a batch of lab
 PDFs sorted by draw date, FDG PET-CT at the end of first-line chemotherapy
 (complete metabolic response, its limit, incidental vertebral fractures,
-PARP inhibitor maintenance after SOLO-1, asking for the images),
+PARP inhibitor maintenance after SOLO-1, asking for the images, the
+access sheet as a password and who is in Cc),
 genetic counselling after a possibly inherited variant (the folder,
 who fills it in, relatives' own testing, pre-filling a scanned form with
 a reportlab overlay and pdftk multistamp, delegating open questions, checking the returned folder, late additions
