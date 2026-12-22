@@ -331,6 +331,30 @@ against it.
   unanswered, ask the new questions in reply to her mail and list the
   still-missing items below them (with the dates of the first
   requests), asking her to forward them if she cannot answer herself.
+- **Reading a carboplatin dose list.** A list per dose with "AUC 2,
+  80 %: 98 mg" and the eGFR of that day lets you check the arithmetic.
+  The Calvert formula is dose = AUC × (clearance + 25); solved for
+  clearance it shows what the pharmacy actually used. The lab's eGFR is
+  normalised to 1.73 m² body surface, while doses are usually computed
+  from an absolute clearance (Cockcroft-Gault with age and weight). For a
+  small woman in her eighties that is often 10–20 ml/min lower than the
+  printed eGFR, so the doses are smaller than the eGFR would suggest.
+  That is expected, not an error. A step from 80 % to 100 % mid-course
+  means the start was cautious and the drug is tolerated. Ask for the
+  weight and formula used if the numbers do not fit.
+- **Plans change quietly.** A drug may be dropped by agreement between
+  patient and oncologist (for example paclitaxel, keeping carboplatin
+  alone) without anyone telling the family. Ask "what is she getting
+  now, and since when?" rather than assuming the original regimen.
+- **How many marker values exist.** "All CA-125 values since the start"
+  may be two: one at diagnosis and one under treatment. Many clinics
+  measure every 2–3 months, plus a final value after the last dose.
+  That final value, at least 28 days after the previous one, is what
+  confirms a GCIG response.
+- **A batch of lab PDFs.** When a clinic sends a dozen reports with
+  near-identical file names, sort them by the draw date printed inside
+  (`pdftotext` and grep `Entnahmedatum`), keep only the new ones, and
+  file them by draw date.
 
 ### FAPI PET during chemotherapy (notes)
 
@@ -364,6 +388,52 @@ instead of glucose uptake (FDG). What the evidence says, as of late 2026:
 
 Question for the oncologist: "When is the first imaging planned, CT or
 PET, and is there a decision a FAPI PET would change?"
+
+### FDG PET-CT at the end of first-line chemotherapy (notes)
+
+**Reading the report.** Look at the "Beurteilung" (assessment) and
+compare with the baseline CT:
+- "kein Nachweis metabolisch aktiver Tumormanifestationen" means a
+  complete metabolic response
+- "grössenstationäre Weichteilformation ohne erhöhte metabolische
+  Aktivität, DD metabolisch inaktives Tumorresiduum" means a lump of
+  unchanged size that no longer takes up glucose: scar or dead tumour
+- an OMD line ("number of non-regional metastases: n = 0") counts
+  distant metastases for oligometastatic classification
+- regression of ascites and pleural effusions and of urinary obstruction
+  is part of the response
+
+**Its limit.** FDG PET misses peritoneal deposits below roughly 5–10 mm.
+"Not detectable" is not "cured"; microscopic residual disease is common
+in high-grade serous cancer. The final CA-125 completes the picture.
+
+**Incidental findings.** Old vertebral compression or wedge fractures
+reported as "stationär" are not tumour, but at this age they point to
+osteoporosis: ask about bone density, vitamin D, calcium and treatment.
+Long stretches of FDG uptake in the oesophagus or rectosigmoid are
+usually inflammatory or physiological.
+
+**The question it raises: maintenance.** With a BRCA1/2 mutation and a
+response to first-line platinum, maintenance with a PARP inhibitor is
+standard. Olaparib for two years delayed progression markedly in SOLO-1
+([Moore, NEJM 2018](https://www.nejm.org/doi/full/10.1056/NEJMoa1810858));
+seven-year overall survival was 67 % versus 46.5 %
+([DiSilvestro, JCO 2023](https://ascopubs.org/doi/10.1200/JCO.22.01549)).
+Points to raise:
+- whether a liquid-biopsy BRCA result suffices for the insurer's cost
+  approval or the germline result is needed first, so do not postpone
+  the counselling appointment
+- the reduced dose for a creatinine clearance of 31–50 ml/min (200 mg
+  twice daily instead of 300 mg)
+- anaemia as the most frequent side effect, so close blood counts at
+  first
+- few patients over 80 in the trials, and SOLO-1 required a
+  platinum-taxane combination, so weigh it individually
+
+**The images.** The nuclear medicine dispatcher sends the report on
+request but not the images. Ask in the same thread for a PACSonWEB
+access code for that study (each study has its own code) or a DICOM
+download.
 
 ## Genetic counselling after a possibly inherited variant (notes)
 
